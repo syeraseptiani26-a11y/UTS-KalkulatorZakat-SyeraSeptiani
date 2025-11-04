@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <title>UTS Logika Kalkulator Zakat</title>
+    <link rel="stylesheet" href="zakat.css">
+</head>
+<body>
+    <div class="container">
+        <h1>UTS Logika Matematika</h1>
+
+        <div class="info">
+            <p><b>Nama:</b> Syera Septiani</p>
+            <p><b>NIM:</b> 256512004</p>
+            <p><b>Prodi:</b> Informatika</p>
+            <p><b>Dosen:</b> Iin Sholihin M.KOM</p>
+            <p><b>Universitas:</b> Maso'em University</p>
+        </div>
+        
+        <div id="inputEmas">
+            <label>Jumlah emas (gram):</label>
+            <input type="number" id="emas" /><br><br>
+            <label>Lama Kepemilikan (tahun):</label>
+            <input type="number" id="haul" /><br><br>
+        </div>
+
+        <div id="inputPertanian" >
+            <label>Jumlah Pertanian (kg):</label>
+            <input type="number" id="panen" /><br><br>
+        </div>
+
+        <div id="inputPenghasilan">
+            <label>Jumlah Penghasilan (rp):</label>
+            <input type="number" id="gaji" /><br><br>
+        </div>
+
+        <button onclick="cekZakat()">Cek Zakat</button>
+
+        <div class="output">
+            <p id="hasil"></p>
+            <p id="penjelasan"></p>
+        </div>
+    </div>
+
+    <!-- untuk menghubungkan ke JS -->
+    <script src="zakat.js"></script>
+</body>
+</html>
